@@ -1,6 +1,6 @@
 # Viral App Accounts On TikTok
 
-[![Watch the 30 second demo](assets/demo-poster.png)](assets/demo.mp4)
+[![30 second demo](assets/demo.gif)](assets/demo.mp4)
 
 For app founders and marketers who want to see which TikTok formats are selling apps right now.
 
